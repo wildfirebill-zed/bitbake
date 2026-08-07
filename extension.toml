@@ -1,0 +1,11 @@
+id = "bitbake"
+name = "Bitbake"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "Language support for Bitbake."
+repository = "https://github.com/example/bitbake"
+
+[grammars.bitbake]
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-bitbake"
+rev = "a5d04fdb5a69a02b8fa8eb5525a60dfb5309b73b"
